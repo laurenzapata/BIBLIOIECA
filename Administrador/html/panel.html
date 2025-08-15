@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Panel Admin Biblioteca - Panel Principal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="styleheet" href="style.css">
+</head>
+<body class="bg-gray-100 font-sans leading-relaxed text-gray-800">
+
+  <div class="flex h-screen">
+
+    <nav id="sidebar" class="w-64 bg-white border-r border-gray-300 flex flex-col">
+      <div class="px-6 py-6 border-b border-gray-300">
+        <div class="flex items-center space-x-3">
+          <div class="bg-blue-600 p-3 rounded-md text-white">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true" role="img" >
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16h8M8 12h8m-7-4h7a2 2 0 012 2v6a2 2 0 01-2 2H9a4 4 0 01-4-4V8a2 2 0 012-2z" />
+            </svg>
+          </div>
+          <div>
+            <h1 class="font-bold text-lg select-none">BIBLIOIECA</h1>
+            <p class="text-xs text-gray-500 select-none">Panel Admin</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex-grow overflow-y-auto pt-6">
+        <div class="px-6 mb-8">
+          <div class="flex items-center space-x-4 bg-blue-100 rounded-lg px-4 py-3 cursor-default select-none">
+            <img src="images.jpg" alt="Perfil de Administrador, BIBLIOIECA, silueta de persona, fondo blanco" class="h-10 w-10 rounded-full object-cover" onerror="this.onerror=null;this.src='descarga.png';" />
+            <div class="text-sm">
+              <p class="font-semibold text-gray-900">Administrador</p>
+              <p class="text-xs text-gray-500">BIBLIOIECA</p>
+            </div>
+          </div>
+        </div>
+
+        <ul>
+          <li>
+            <a href="panel.html" class="group sidebar-btn active" aria-current="page" aria-label="Panel Principal">
+              <div class="inline-flex items-center space-x-2 px-6 py-3 w-full text-gray-800 rounded-r-full hover:bg-blue-100 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <svg class="w-5 h-5 text-blue-600 group-active:text-blue-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path stroke-linecap="round" stroke-linejoin="round" d="M3 3v18h18" /></svg>
+                <span class="font-semibold">Panel Principal</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="libros.html" class="group sidebar-btn" aria-label="Gestión de Libros">
+              <div class="inline-flex items-center space-x-2 px-6 py-3 w-full text-gray-700 rounded-r-full hover:bg-blue-100 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <svg class="w-5 h-5 text-gray-600 group-hover:text-blue-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path stroke-linecap="round" stroke-linejoin="round" d="M12 20l9-5-9-5-9 5 9 5z" /></svg>
+                <span class="font-semibold">Gestión de Libros</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="usuarios.html" class="group sidebar-btn" aria-label="Gestión de Usuarios">
+              <div class="inline-flex items-center space-x-2 px-6 py-3 w-full text-gray-700 rounded-r-full hover:bg-blue-100 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <svg class="w-5 h-5 text-gray-600 group-hover:text-blue-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a4 4 0 00-3-3.87M9 20h.01M5 20h.01M12 14a4 4 0 110-8 4 4 0 010 8z" /></svg>
+                <span class="font-semibold">Gestión de Usuarios</span>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="prestamos.html" class="group sidebar-btn" aria-label="Gestión de Préstamos">
+              <div class="inline-flex items-center space-x-2 px-6 py-3 w-full text-gray-700 rounded-r-full hover:bg-blue-100 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <svg class="w-5 h-5 text-gray-600 group-hover:text-blue-600" fill="none" stroke="currentColor" stroke-width="2"  viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v16h16" /></svg>
+                <span class="font-semibold">Gestión de Préstamos</span>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="p-6 border-t border-gray-300">
+        <button id="logoutBtn" class="w-full text-left text-red-600 font-semibold hover:text-red-800 focus:outline-none focus:ring-2 focus:ring-red-600 rounded">
+          <svg class="inline-block w-5 h-5 mr-1 align-middle" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path stroke-linecap="round" stroke-linejoin="round" d="M17 16l4-4m0 0l-4-4m4 4H7" /></svg>
+          Cerrar Sesión
+        </button>
+      </div>
+    </nav>
+
+    <main class="flex-grow p-8 overflow-auto">
+      <section id="section-panel" class="content-section">
+        <h2 class="text-3xl font-bold mb-1">Panel Principal</h2>
+        <p class="text-gray-600 mb-8">Resumen general de la biblioteca digital</p>
+        
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+          <div class="bg-white p-5 rounded-xl shadow-sm flex flex-col justify-between border border-gray-100">
+            <div class="flex items-center gap-3">
+              <div class="bg-blue-100 p-3 rounded-lg text-blue-600">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 9a3 3 0 10-6 0 3 3 0 006 0zM12 14h.01M18 14h.01M14 18H6a4 4 0 01-4-4v-2a2 2 0 012-2h10a2 2 0 012 2v2a4 4 0 01-4 4z"/></svg>
+              </div>
+              <div>
+                <p class="font-semibold text-lg" id="metric-usuarios">0</p>
+                <p class="text-sm text-gray-500">Usuarios Registrados</p>
+              </div>
+            </div>
+            <p class="text-green-600 text-xs font-semibold mt-3">+12% vs mes anterior</p>
+          </div>
+          <div class="bg-white p-5 rounded-xl shadow-sm flex flex-col justify-between border border-gray-100">
+            <div class="flex items-center gap-3">
+              <div class="bg-green-100 p-3 rounded-lg text-green-600">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2L4 7v7a6 6 0 006 6h8a6 6 0 006-6V7l-8-5z"/></svg>
+              </div>
+              <div>
+                <p class="font-semibold text-lg" id="metric-libros">0</p>
+                <p class="text-sm text-gray-500">Libros Disponibles</p>
+              </div>
+            </div>
+            <p class="text-green-600 text-xs font-semibold mt-3">+23 nuevos esta semana</p>
+          </div>
+          <div class="bg-white p-5 rounded-xl shadow-sm flex flex-col justify-between border border-gray-100">
+            <div class="flex items-center gap-3">
+              <div class="bg-orange-100 p-3 rounded-lg text-orange-600">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 14l-1 5-5-1 1-5-4-4 4-4 1-5 5 1 4-4 4 4-1 5 5 1-5 1-4 4z"/></svg>
+              </div>
+              <div>
+                <p class="font-semibold text-lg" id="metric-prestamos-activos">0</p>
+                <p class="text-sm text-gray-500">Préstamos Activos</p>
+              </div>
+            </div>
+            <p class="text-green-600 text-xs font-semibold mt-3">78 vencen esta semana</p>
+          </div>
+          <div class="bg-white p-5 rounded-xl shadow-sm flex flex-col justify-between border border-gray-100">
+            <div class="flex items-center gap-3">
+              <div class="bg-red-100 p-3 rounded-lg text-red-600">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 6L6 18M6 6l12 12"/></svg>
+              </div>
+              <div>
+                <p class="font-semibold text-lg" id="metric-prestamos-vencidos">0</p>
+                <p class="text-sm text-gray-500">Préstamos Vencidos</p>
+              </div>
+            </div>
+            <p class="text-red-600 text-xs font-semibold mt-3">-8 vs semana anterior</p>
+          </div>
+        </div>
+
+        <section>
+          <h3 class="text-xl font-semibold mb-3">Actividad Reciente</h3>
+          <ul id="recentActivity" class="bg-white rounded-xl shadow border border-gray-200 divide-y divide-gray-200 max-h-52 overflow-y-auto">
+            </ul>
+        </section>
+      </section>
+    </main>
+
+  </div>
+
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-green-600 text-white rounded-lg px-6 py-3 shadow-lg text-center opacity-0 pointer-events-none max-w-xs"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
